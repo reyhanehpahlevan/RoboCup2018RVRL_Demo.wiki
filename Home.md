@@ -4,7 +4,13 @@ Welcome to the RoboCup2018RVRL_Demo wiki!
 BLACK DOT : Check points for calculating S in the scoring figure.
 
 __* Preliminary 1__  
-![Preliminary 1 field image and invisible check point locations.](wiki/img/explorationPoints-60points.png)  
+![Preliminary 1 field image and invisible check point locations.](wiki/img/PreL1_explorationPoints-60points.png)  
+
+__* Preliminary 2__  
+![Preliminary 2 field image and invisible check point locations.](wiki/img/PreL2_indoor_1_633points.png)  
+
+__* Preliminary 3__  
+![Preliminary 3 field image and invisible check point locations.](wiki/img/PreL3_outdoor.png)  
 
 ## Submitted maps from teams.  
 RED DOT : Counted check points for calculating S in the scoring figure.
@@ -12,7 +18,19 @@ RED DOT : Counted check points for calculating S in the scoring figure.
 __* Preliminary 1__
 - Edinbots : No map submitted.  
 - Cambridge :  
-![Preliminary1_Cambridge_map.](wiki/img/Cambridge_Prel1-12points.jpg)  
+![Preliminary1_Cambridge_map.](wiki/img/PreL1_Cambridge-12points.jpg)  
+
+__* Preliminary 2__
+- Edinbots :   
+![Preliminary2_Edinbots_map.](wiki/img/PreL2_Edinbot-18points.png)  
+- Cambridge :  
+![Preliminary2_Cambridge_map.](wiki/img/PreL2_Camrbidge-38points.jpg)  
+
+__* Preliminary 3__
+- Edinbots :   
+![Preliminary3_Edinbots_map.](wiki/img/PreL3_Edibots.jpg)  
+- Cambridge :  
+![Preliminary3_Cambridge_map.](wiki/img/PreL3_Cambridge.png)  
 
 ## The score board
 You can see [the score board.](https://docs.google.com/spreadsheets/d/1-B7wG5-vcC4PbqGRlvNE4zfG6vQnTvdOxo-FyXnkg1U/edit#gid=0)  
