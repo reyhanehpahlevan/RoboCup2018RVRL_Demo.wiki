@@ -12,4 +12,4 @@ RED DOT : Counted check points for calculating S in the scoring figure.
 __* Preliminary 1__
 - Edinbots : No map submitted.  
 - Cambridge :  
-![Preliminary1_Cambridge_map.](Cambridge_Prel1-12points)  
+![Preliminary1_Cambridge_map.](Cambridge_Prel1-12points.png)  
