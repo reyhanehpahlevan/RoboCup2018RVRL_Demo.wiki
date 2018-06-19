@@ -1,6 +1,6 @@
 Welcome to the RoboCup2018RVRL_Demo wiki!
 
-## Field images aaaa
+## Field images 
 BLACK DOT : Check points for calculating S in the scoring figure.
 
 __* Preliminary 1__  
