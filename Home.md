@@ -39,7 +39,7 @@ __* Semi-Final 1__
 - Edinbots :   
 ![SemiFinal1_Edinbots_map.](wiki/img/SF1_Edinbots_45_points.png)  
 - Cambridge :  
-![SemiFinal1_Cambridge_map.](wiki/img/SF1_Cambridge_70_points.png)  
+![SemiFinal1_Cambridge_map.](wiki/img/SF1_Cambridge_70_points.jpg)  
 
 ## The score board
 You can see [the score board.](https://docs.google.com/spreadsheets/d/1-B7wG5-vcC4PbqGRlvNE4zfG6vQnTvdOxo-FyXnkg1U/edit#gid=0)  
