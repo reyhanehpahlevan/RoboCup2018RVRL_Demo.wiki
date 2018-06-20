@@ -11,7 +11,6 @@ __* Preliminary 2__
 
 __* Preliminary 3__  
 ![Preliminary 3 field image and invisible check point locations.](wiki/img/PreL3_outdoor_349points.png)  
-This file was broken, but black dots was putted on all over the map.
 
 ## Submitted maps from teams.  
 RED DOT : Counted check points for calculating S in the scoring figure.
