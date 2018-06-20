@@ -13,7 +13,7 @@ __* Preliminary 3__
 ![Preliminary 3 field image and invisible check point locations.](wiki/img/PreL3_outdoor_349points.png)  
 
 __* Semi-Final 1__  
-![Semi-Final 1 field image and invisible check point locations.](wiki/img/SF1_indoor_1_120_points.png)  
+![Semi-Final 1 field image and invisible check point locations.](wiki/img/SF1_indoor_1_121_points.png)  
 
 ## Submitted maps from teams.  
 RED DOT : Counted check points for calculating S in the scoring figure.
@@ -36,11 +36,10 @@ __* Preliminary 3__
 ![Preliminary3_Cambridge_map.](wiki/img/PreL3_cambridge_32points.png)  
 
 __* Semi-Final 1__
-COMING SOON!!  
 - Edinbots :   
-![SemiFinal1_Edinbots_map.](wiki/img/SF1_Edibots_XXpoints.png)  
+![SemiFinal1_Edinbots_map.](wiki/img/SF1_Edinbots_45_points.png)  
 - Cambridge :  
-![SemiFinal1_Cambridge_map.](wiki/img/SF1_cambridge_XXpoints.png)  
+![SemiFinal1_Cambridge_map.](wiki/img/SF1_Cambridge_70_points.png)  
 
 ## The score board
 You can see [the score board.](https://docs.google.com/spreadsheets/d/1-B7wG5-vcC4PbqGRlvNE4zfG6vQnTvdOxo-FyXnkg1U/edit#gid=0)  
