@@ -29,7 +29,7 @@ __* Preliminary 2__
 
 __* Preliminary 3__
 - Edinbots :   
-![Preliminary3_Edinbots_map.](wiki/img/PreL3_Edibots_33points.jpg)  
+![Preliminary3_Edinbots_map.](wiki/img/PreL3_Edibots_33points.png)  
 - Cambridge :  
 ![Preliminary3_Cambridge_map.](wiki/img/PreL3_cambridge_32points.png)  
 
