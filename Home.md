@@ -10,7 +10,8 @@ __* Preliminary 2__
 ![Preliminary 2 field image and invisible check point locations.](wiki/img/PreL2_indoor_1_633points.png)  
 
 __* Preliminary 3__  
-![Preliminary 3 field image and invisible check point locations.](wiki/img/PreL3_outdoor.png)  
+![Preliminary 3 field image and invisible check point locations.](wiki/img/PreL3_outdoor_349points.png)  
+This file was broken, but black dots was putted on all over the map.
 
 ## Submitted maps from teams.  
 RED DOT : Counted check points for calculating S in the scoring figure.
@@ -28,11 +29,11 @@ __* Preliminary 2__
 
 __* Preliminary 3__
 - Edinbots :   
-![Preliminary3_Edinbots_map.](wiki/img/PreL3_Edibots.jpg)  
+![Preliminary3_Edinbots_map.](wiki/img/PreL3_Edibots_33points.jpg)  
 - Cambridge :  
-![Preliminary3_Cambridge_map.](wiki/img/PreL3_Cambridge.png)  
+![Preliminary3_Cambridge_map.](wiki/img/PreL3_cambridge_32points.png)  
 
 ## The score board
 You can see [the score board.](https://docs.google.com/spreadsheets/d/1-B7wG5-vcC4PbqGRlvNE4zfG6vQnTvdOxo-FyXnkg1U/edit#gid=0)  
 
-### Updated : 19/June/2018  
+### Updated : 20/June/2018  
