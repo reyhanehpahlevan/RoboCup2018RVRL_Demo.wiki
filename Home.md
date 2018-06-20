@@ -15,8 +15,8 @@ __* Preliminary 3__
 __* Semi-Final 1__  
 ![Semi-Final 1 field image and invisible check point locations.](wiki/img/SF1_indoor_1_121_points.png)  
 
-__* Semi-Final 2__  COMING SOON  
-![Semi-Final 2 field image and invisible check point locations.](wiki/img/SF2_indoor_1_121_points.png)  
+__* Semi-Final 2__  
+![Semi-Final 2 field image and invisible check point locations.](wiki/img/SF2_map_63_points.png)  
 
 ## Submitted maps from teams.  
 RED DOT : Counted check points for calculating S in the scoring figure.
@@ -56,13 +56,13 @@ Real time factor=0.41
 ![SemiFinal1_Cambridge_map.](wiki/img/SF1_Cambridge_70_points.jpg)  
 Real time factor=0.51
 
-__* Semi-Final 2__  COMING SOON  
+__* Semi-Final 2__  
 - Edinbots :   
-![SemiFinal1_Edinbots_map.](wiki/img/SF2_Edinbots_45_points.png)  
+![SemiFinal1_Edinbots_map.](wiki/img/SF2_Edinbots_20_points.png)  
 Real time factor=0.33
 
 - Cambridge :  
-![SemiFinal1_Cambridge_map.](wiki/img/SF2_Cambridge_70_points.jpg)  
+![SemiFinal1_Cambridge_map.](wiki/img/SF2_cambridge_26_points.png)  
 Real time factor=0.35
 
 ## The score board
