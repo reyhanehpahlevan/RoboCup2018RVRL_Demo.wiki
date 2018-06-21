@@ -1,5 +1,11 @@
 Welcome to the RoboCup2018RVRL_Demo wiki!
 
+## Group Photo
+![Preliminary 1 field image and invisible check point locations.](wiki/img/RC2018RVRL_groupPhoto.JPG)  
+
+## The score board
+You can see [the score board.](https://docs.google.com/spreadsheets/d/1-B7wG5-vcC4PbqGRlvNE4zfG6vQnTvdOxo-FyXnkg1U/edit#gid=0)  
+
 ## Field images 
 BLACK DOT : Check points for calculating S in the scoring figure.
 
@@ -65,7 +71,4 @@ Real time factor=0.33
 ![SemiFinal1_Cambridge_map.](wiki/img/SF2_cambridge_26_points.png)  
 Real time factor=0.35
 
-## The score board
-You can see [the score board.](https://docs.google.com/spreadsheets/d/1-B7wG5-vcC4PbqGRlvNE4zfG6vQnTvdOxo-FyXnkg1U/edit#gid=0)  
-
-### Updated : 20/June/2018  
+### Updated : 21/June/2018  
