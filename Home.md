@@ -24,8 +24,11 @@ __* Semi-Final 1__
 __* Semi-Final 2__  
 ![Semi-Final 2 field image and invisible check point locations.](wiki/img/SF2_map_63_points.png)  
 
-__* Semi-Final 2__  
-![Semi-Final 2 field image and invisible check point locations.](wiki/img/F1_map_147_points.png)  
+__* Final 1__  
+![Final 1 field image and invisible check point locations.](wiki/img/F1_map_147_points.png)  
+
+__* Final 2__  
+![Final 2 field image and invisible check point locations.](wiki/img/F2_map_146points.png)  
 
 ## Submitted maps from teams.  
 RED DOT : Counted check points for calculating S in the scoring figure.  
@@ -58,7 +61,7 @@ Real time factor=0.5
 
 __* Semi-Final 1__  
 - Edinbots :   
-![SemiFinal1_Edinbots_map.](wiki/img/SF1_Edinbots_45_points.png)  
+![SemiFinal1_Edinbots_map.](wiki/img/SF1_Edinbots_48_points.png)  
 Real time factor=0.41  
 
 - Cambridge :  
@@ -67,7 +70,7 @@ Real time factor=0.51
 
 __* Semi-Final 2__  
 - Edinbots :   
-![SemiFinal2_Edinbots_map.](wiki/img/SF2_Edinbots_20_points.png)  
+![SemiFinal2_Edinbots_map.](wiki/img/SF2_Edinbots_22_points.png)  
 Real time factor=0.33  
 
 - Cambridge :  
@@ -76,13 +79,22 @@ Real time factor=0.35
 
 __* Final 1__  
 - Edinbots :   
-![Final1_Edinbots_map.](wiki/img/F1_edinbots_47_points.png)  
+![Final1_Edinbots_map.](wiki/img/F1_edinbots_58_points.png)  
 Real time factor=0.19  
 Play time was extended 7 mins.  
 
 - Cambridge :  
-![Final1_Cambridge_map.](wiki/img/F1_Cambridge_40_points.png)  
+![Final1_Cambridge_map.](wiki/img/F1_Cambridge_47_points.png)  
 Real time factor=0.25  
 Play time was extended 7 mins.  
 
-### Updated : 21/June/2018  
+__* Final 2__  
+- Edinbots :   
+![Final2_Edinbots_map.](wiki/img/F2_Edinbots_41_points.png)  
+Real time factor=0.19  
+
+- Cambridge :  
+![Final2_Cambridge_map.](wiki/img/F2_Cambridge_33_points.png)  
+Real time factor=0.25  
+
+### Updated : 22/June/2018  
