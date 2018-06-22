@@ -28,7 +28,7 @@ __* Final 1__
 ![Final 1 field image and invisible check point locations.](wiki/img/F1_map_147_points.png)  
 
 __* Final 2__  
-![Final 2 field image and invisible check point locations.](wiki/img/F2_map_146points.png)  
+![Final 2 field image and invisible check point locations.](wiki/img/F2_map_146_points.png)  
 
 ## Submitted maps from teams.  
 RED DOT : Counted check points for calculating S in the scoring figure.  
