@@ -35,7 +35,7 @@ RED DOT : Counted check points for calculating S in the scoring figure.
 
 __* Preliminary 1__  
 - Edinbots : No map submitted.  
-Real time factor==0.65  
+Real time factor=0.65  
 
 - Cambridge :  
 ![Preliminary1_Cambridge_map.](wiki/img/PreL1_Cambridge-12points.jpg)  
@@ -91,10 +91,10 @@ Play time was extended 7 mins.
 __* Final 2__  
 - Edinbots :   
 ![Final2_Edinbots_map.](wiki/img/F2_Edinbots_41_points.png)  
-Real time factor=0.19  
+Real time factor=0.33  
 
 - Cambridge :  
 ![Final2_Cambridge_map.](wiki/img/F2_Cambridge_33_points.png)  
-Real time factor=0.25  
+Real time factor=0.38  
 
 ### Updated : 22/June/2018  
